@@ -1,0 +1,31 @@
+{
+  "format": 1,
+  "words": "OVRA are making sure the captured Italian allies see that Harry's alive. Something strange is going on here.",
+  "sources": {
+    "level_start": {"line":"ow01_karltoself_level_start_01","pack":"envs/MP/Compound/OW01_Compound"},
+    "making_sure": {"film":"Level_8","from":96.3,"to":99},
+    "falseflag_on_grabbing_false_flag_document": {"line":"m13_karltoself_falseflag_on_grabbing_false_flag_document_01","pack":"envs/Obliteration/M13_Obliteration"},
+    "cs_m01_intro_l02_karl": {"line":"cs_m01_intro_l02_karl_01","pack":"envs/Island/M01_Island"},
+    "eyebaling_artillery": {"line":"m05_karltoself_eyebaling_artillery_01","pack":"envs/Monte_Cassino/M05_Monte_Cassino"},
+    "grab_papers_wernicke": {"line":"m13_karltoself_grab_papers_wernicke_01","pack":"envs/Obliteration/M13_Obliteration"},
+    "level_start_04": {"line":"m11_karltoself_level_start_04","pack":"envs/Inception/M11_Inception"},
+    "harry_has_got_to_safety": {"line":"ow02_karltoself_harry_has_got_to_safety_01","pack":"envs/MP/RailYard/OW02_RailYard"},
+    "collapse_reactor_chamber_on_entering_chamber": {"line":"m13_karltoself_collapse_reactor_chamber_on_entering_chamber_01","pack":"envs/Obliteration/M13_Obliteration"},
+    "kidnap_scientist_killed_2_scientist": {"line":"m13_karltoself_kidnap_scientist_killed_2_scientist_01","pack":"envs/Obliteration/M13_Obliteration"},
+    "falseflag_on_eyeballing_allied_vehicles_alt_new": {"line":"m13_karltoself_falseflag_on_eyeballing_allied_vehicles_alt_new","pack":"envs/Obliteration/M13_Obliteration"}
+  },
+  "cuts": [
+    {"from":"level_start","start":1.345,"end":1.772,"gap_ms":0,"db":1,"fade_in_ms":40},
+    {"from":"making_sure","start":96.825,"end":97.5,"gap_ms":-14,"fade_out_ms":20,"fade_in_ms":30},
+    {"from":"falseflag_on_grabbing_false_flag_document","start":0.615,"end":0.742,"gap_ms":-20,"db":3,"fade_in_ms":30},
+    {"from":"cs_m01_intro_l02_karl","start":1.512,"end":2.438,"gap_ms":38},
+    {"from":"eyebaling_artillery","start":2.235,"end":2.618,"gap_ms":-45,"db":-0.5,"fade_in_ms":150},
+    {"from":"grab_papers_wernicke","start":3.588,"end":3.85,"gap_ms":-25,"db":-2},
+    {"from":"level_start_04","start":5.878,"end":6.012,"gap_ms":-18,"db":2,"fade_out_ms":10,"fade_in_ms":30},
+    {"from":"harry_has_got_to_safety","start":0.03,"end":0.11,"gap_ms":80,"db":-4},
+    {"from":"collapse_reactor_chamber_on_entering_chamber","start":0.535,"end":0.775,"gap_ms":-10,"db":-3},
+    {"from":"kidnap_scientist_killed_2_scientist","start":1.4975,"end":2.2,"gap_ms":-40,"db":-1,"fade_out_ms":60},
+    {"from":"falseflag_on_eyeballing_allied_vehicles_alt_new","start":5.28,"end":7.01,"gap_ms":1000,"fade_out_ms":40}
+  ],
+  "pitch": [[2.22,1],[2.26,1.03],[2.31,0.82],[2.42,0.88],[2.5,0.93],[2.57,1]]
+}

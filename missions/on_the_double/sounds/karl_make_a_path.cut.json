@@ -1,0 +1,24 @@
+{
+  "format": 1,
+  "words": "I'll need to make a path so Harry can escape.",
+  "sources": {
+    "ill_need_to": {"film":"DLC_Deathstorm1_intro","from":56.8,"to":58.6},
+    "eyeball_tower_fortress_turret": {"line":"m06_karltoself_eyeball_tower_fortress_turret_01","pack":"envs/Coastal_Facility/M06_Coastal_Facility"},
+    "eyebaling_artillery": {"line":"m05_karltoself_eyebaling_artillery_01","pack":"envs/Monte_Cassino/M05_Monte_Cassino"},
+    "m04_igd3a_l02_karl_02": {"line":"m04_igd3a_l02_karl_02","pack":"envs/Dockyard/M04_Dockyard"},
+    "killed_rothbauer": {"line":"m07_karltoself_killed_rothbauer_01","pack":"envs/Forest/M07_Forest"},
+    "cs_m01_intro_l11_karl": {"line":"cs_m01_intro_l11_karl_01","pack":"envs/Island/M01_Island"},
+    "after_sofia_sacrifice": {"line":"m08_karltoself_after_sofia_sacrifice_01","pack":"envs/Fortress/M08_Fortress"}
+  },
+  "cuts": [
+    {"from":"ill_need_to","start":57.345,"end":57.742,"gap_ms":0,"db":1,"fade_out_ms":12,"fade_in_ms":20},
+    {"from":"eyeball_tower_fortress_turret","start":0.462,"end":0.66,"gap_ms":-10,"db":3,"fade_in_ms":20},
+    {"from":"eyeball_tower_fortress_turret","start":0.652,"end":0.735,"gap_ms":-8,"db":7},
+    {"from":"eyebaling_artillery","start":2.7,"end":2.975,"gap_ms":35,"db":1},
+    {"from":"m04_igd3a_l02_karl_02","start":0.168,"end":0.455,"gap_ms":-25,"db":-3,"fade_in_ms":30},
+    {"from":"killed_rothbauer","start":1.43,"end":1.66,"gap_ms":-22,"db":-1},
+    {"from":"cs_m01_intro_l11_karl","start":3.198,"end":3.35,"gap_ms":40},
+    {"from":"after_sofia_sacrifice","start":2.172,"end":2.72,"gap_ms":-10}
+  ],
+  "pitch": [[1.09,1],[1.17,0.81],[1.24,0.83],[1.31,0.87],[1.38,0.86],[1.5,0.9],[1.6,0.98],[1.63,1]]
+}

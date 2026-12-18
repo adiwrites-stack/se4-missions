@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "words": "There's the lookalike.",
+  "sources": {
+    "on_eyeballing_dead_drop": {"line":"m11_karltoself_on_eyeballing_dead_drop_01","pack":"envs/Inception/M11_Inception"},
+    "doppleganger_intro": {"line":"m11_karltoself_doppleganger_intro_01","pack":"envs/Inception/M11_Inception"}
+  },
+  "cuts": [
+    {"from":"on_eyeballing_dead_drop","start":0.195,"end":0.53,"gap_ms":0},
+    {"from":"doppleganger_intro","start":8.375,"end":9.06,"gap_ms":0,"db":1,"fade_in_ms":25}
+  ]
+}

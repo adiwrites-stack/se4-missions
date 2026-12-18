@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "words": "Have to find and free Harry.",
+  "sources": {
+    "level_start_02_alt": {"line":"m12_karltoself_level_start_02_alt","pack":"envs/Infiltration/M12_Infiltration"},
+    "collapse_reactor_chamber_on_entering_chamber": {"line":"m13_karltoself_collapse_reactor_chamber_on_entering_chamber_01","pack":"envs/Obliteration/M13_Obliteration"}
+  },
+  "cuts": [
+    {"from":"level_start_02_alt","start":6.52,"end":7.845,"gap_ms":0},
+    {"from":"collapse_reactor_chamber_on_entering_chamber","start":0.535,"end":0.79,"gap_ms":-22,"db":-3,"fade_out_ms":70}
+  ]
+}

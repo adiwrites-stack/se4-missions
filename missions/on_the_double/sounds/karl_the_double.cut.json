@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "words": "The double should be somewhere around here. Practising his lines.",
+  "sources": {
+    "on_acquiring_memo_from_dorfmann": {"line":"m04_karltoself_on_acquiring_memo_from_dorfmann_01","pack":"envs/Dockyard/M04_Dockyard"},
+    "escaping_the_island": {"line":"m10_karltoself_escaping_the_island_01","pack":"envs/Kill_Hitler/M10_Kill_Hitler"},
+    "on_enter_village": {"line":"m02_karltoself_on_enter_village_01","pack":"envs/Marina/M02_Marina"},
+    "discovered_smg_range_variant_05": {"line":"rng_karltoself_discovered_smg_range_variant_05","pack":"envs/Shooting_Range/M00_Shooting_Range"},
+    "falseflag_on_grabbing_false_flag_document": {"line":"m13_karltoself_falseflag_on_grabbing_false_flag_document_01","pack":"envs/Obliteration/M13_Obliteration"}
+  },
+  "cuts": [
+    {"from":"on_acquiring_memo_from_dorfmann","start":2.45,"end":2.535,"gap_ms":0,"db":1},
+    {"from":"escaping_the_island","start":3.03,"end":3.355,"gap_ms":40},
+    {"from":"on_enter_village","start":0.795,"end":2.26,"gap_ms":-8},
+    {"from":"discovered_smg_range_variant_05","start":0.485,"end":0.985,"gap_ms":450,"db":-1},
+    {"from":"escaping_the_island","start":2.785,"end":2.945,"gap_ms":-12},
+    {"from":"falseflag_on_grabbing_false_flag_document","start":8.505,"end":9.07,"gap_ms":-10,"db":1}
+  ]
+}

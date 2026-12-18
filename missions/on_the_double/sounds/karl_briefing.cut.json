@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "makes": "karl_briefing.wav",
+  "words": "According to the Allied informant, Harry's been transferred to OVRA's listening post. This place is run by one of Mussolini's allies. The Partisan spy said OVRA are planning something vital. But my priority is simple. I need to find my friend.",
+  "sources": {
+    "false_flag": { "line": "m13_karltoself_falseflag_on_grabbing_false_flag_document_01", "pack": "envs/Obliteration/M13_Obliteration" },
+    "galvani": { "line": "m12_karltoself_level_start_02_alt", "pack": "envs/Infiltration/M12_Infiltration" },
+    "harry_safe": { "line": "ow02_karltoself_harry_has_got_to_safety_01", "pack": "envs/MP/RailYard/OW02_RailYard" },
+    "alsos": { "line": "m11_karltoself_alsos_objective_01_alt", "pack": "envs/Inception/M11_Inception" },
+    "digest": { "line": "m06_karltoself_on_reading_intercept_digest_02", "pack": "envs/Coastal_Facility/M06_Coastal_Facility" },
+    "listening_post": { "line": "ow01_karltoself_eyeballing_listening_station_bunker_01", "pack": "envs/MP/Compound/OW01_Compound" },
+    "approaching_hq": { "line": "ow02_karltoself_approaching_hq_01", "pack": "envs/MP/RailYard/OW02_RailYard" },
+    "fascist_state": { "film": "DLC_Deathstorm2_intro", "from": 24.8, "to": 27.7 },
+    "for_the_allies": { "film": "Epilogue", "from": 28.3, "to": 31.2 },
+    "spy_said": { "line": "ow01_karltoself_level_start_01", "pack": "envs/MP/Compound/OW01_Compound" },
+    "something_vital": { "film": "Level_8", "from": 57.0, "to": 58.9 },
+    "priority": { "film": "DLC_Deathstorm3_intro", "from": 42.0, "to": 44.9 },
+    "overseer": { "line": "m04_karltoself_overseer_office_enter_01", "pack": "envs/Dockyard/M04_Dockyard" },
+    "my_friend": { "line": "cs_ow00_genericoutro04_l01_karl_01", "pack": "envs/MP/Compound/OW01_Compound" }
+  },
+  "cuts": [
+    { "from": "false_flag", "start": 0.190, "end": 0.732, "gap_ms": 0 },
+    { "from": "galvani", "start": 2.4335, "end": 3.505, "gap_ms": -35, "db": 1, "fade_in_ms": 130 },
+    { "from": "harry_safe", "start": 0.030, "end": 0.356, "gap_ms": 210, "db": -1.5, "fade_in_ms": 40 },
+    { "from": "alsos", "start": 6.593, "end": 7.240, "gap_ms": 35, "fade_out_ms": 15, "fade_in_ms": 40 },
+    { "from": "digest", "start": 3.287, "end": 3.392, "gap_ms": 45, "db": 1 },
+    { "from": "listening_post", "start": 0.195, "end": 1.510, "gap_ms": -18, "db": -2, "fade_out_ms": 40, "fade_in_ms": 70 },
+    { "from": "approaching_hq", "start": 0.250, "end": 1.410, "gap_ms": 520, "fade_in_ms": 30 },
+    { "from": "fascist_state", "start": 25.805, "end": 26.615, "gap_ms": -10 },
+    { "from": "for_the_allies", "start": 30.272, "end": 31.010, "gap_ms": -42, "fade_out_ms": 60, "fade_in_ms": 90 },
+    { "from": "spy_said", "start": 0.175, "end": 2.190, "gap_ms": 620, "fade_out_ms": 15 },
+    { "from": "something_vital", "start": 57.690, "end": 58.560, "gap_ms": -8, "fade_out_ms": 90, "fade_in_ms": 30 },
+    { "from": "priority", "start": 42.420, "end": 44.720, "gap_ms": 650, "fade_out_ms": 40 },
+    { "from": "overseer", "start": 0.160, "end": 0.778, "gap_ms": 330, "fade_in_ms": 40 },
+    { "from": "my_friend", "start": 0.862, "end": 1.560, "gap_ms": -10, "db": 3, "fade_out_ms": 40, "fade_in_ms": 40 }
+  ],
+  "pitch": [[3.01, 1.000], [3.09, 0.850], [3.24, 0.860], [3.34, 0.820], [3.42, 0.860], [3.58, 0.930], [3.76, 1.000]]
+}

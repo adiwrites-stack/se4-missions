@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "words": "Good work, my friend. There's more to do. I'm going to be here.",
+  "sources": {
+    "searching_partisan_spy_body_in_bunker": {"line":"ow01_harrytoself_searching_partisan_spy_body_in_bunker_01","pack":"envs/MP/Compound/OW01_Compound"},
+    "found_intel_first_set": {"line":"ow01_harrytoself_found_intel_first_set_01","pack":"envs/MP/Compound/OW01_Compound"},
+    "destroyed_switch_junction_1st": {"line":"ow02_harrytoself_destroyed_switch_junction_1st_01","pack":"envs/MP/RailYard/OW02_RailYard"},
+    "finished_looting_03": {"line":"m00_harrytoself_finished_looting_03","pack":"envs/MP/Compound/OW01_Compound"},
+    "finished_looting_08": {"line":"m00_harrytoself_finished_looting_08","pack":"envs/MP/Compound/OW01_Compound"},
+    "finished_looting_04": {"line":"m00_harrytoself_finished_looting_04","pack":"envs/MP/Compound/OW01_Compound"}
+  },
+  "cuts": [
+    {"from":"searching_partisan_spy_body_in_bunker","start":1.74,"end":2.93,"gap_ms":0,"db":-3},
+    {"from":"found_intel_first_set","start":2.08,"end":2.64,"gap_ms":350,"fade_out_ms":25,"fade_in_ms":15},
+    {"from":"destroyed_switch_junction_1st","start":2.155,"end":2.245,"gap_ms":15},
+    {"from":"finished_looting_03","start":1.795,"end":2.1,"gap_ms":5,"db":1},
+    {"from":"finished_looting_08","start":0.65,"end":1.075,"gap_ms":380,"db":1,"fade_in_ms":40},
+    {"from":"finished_looting_04","start":0.64,"end":0.945,"gap_ms":10,"db":-3,"fade_out_ms":15},
+    {"from":"finished_looting_08","start":1.6,"end":2.02,"gap_ms":-15,"db":3,"fade_in_ms":25}
+  ],
+  "pitch": [[2.35,1],[2.38,0.86],[2.61,0.76],[2.66,1],[3.585,1],[3.625,0.76],[3.695,0.72],[3.765,0.64],[3.795,1]]
+}

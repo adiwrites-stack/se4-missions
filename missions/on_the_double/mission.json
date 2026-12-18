@@ -1,0 +1,155 @@
+{
+  "format": 1,
+  "id": "on_the_double",
+  "save_id": "heil_hawker_sp",
+  "version": 1,
+  "needs": {
+    "aim": "unset",
+    "features": ["menu_row", "stock_edit", "person_type", "person_edit", "person_new", "route_loop", "escort", "seated_post", "pick_one", "voice_lines", "search", "spot", "kill", "ring", "document", "intro_edit", "extraction", "meet", "leave", "weapon_in_hand", "invader_spots", "cut_sounds"]
+  },
+  "players": { "max_allied": 1, "invader": true },
+  "invader": { "spots": [], "target_metres": 300, "not_near": { "metres": 40, "people": ["harry", "harry_exit", "geier", "count", "double"] } },
+
+  "map": { "path": "MP/Compound/OW01_Compound", "entity_packs": 5, "title_ids": { "960031C9": "map.title_caps", "296B0F3B": "map.title" } },
+
+  "menu": {
+    "title": "menu.title", "briefing": "menu.briefing", "summary": "menu.summary",
+    "after_title": "menu.after_title", "after_text": "menu.after_text",
+    "pictures": { "select": "4C4D50D0", "blur": "50866695", "load": "1742878F" }
+  },
+
+  "start": {
+    "records": ["186A0", "18BCA"], "at": [62.51, -24.17, -140.97], "yaw": -124.5,
+    "choose_character": true, "weapon": "rifle", "intro": "intro.json"
+  },
+
+  "stock": {
+    "refuse": ["19256", "22EC0"],
+    "refuse_classes": ["5D"],
+    "unlink": ["21A3F"],
+    "keep_objectives": ["191D1", "191C4", "19255", "25671", "191C9", "258F5"],
+    "boxes": [
+      { "record": "24A23", "at": [0.28, -22.54, -172.55], "half": [5, 3, 5] },
+      { "record": "25824", "at": [5000, 1000, 5000], "half": [1, 1, 1] }
+    ],
+    "pins": [ { "record": "24A22", "at": [0.28, -22.54, -172.55] } ]
+  },
+
+  "types": {
+    "aim_harry_hawker": { "parent": "721AF33", "skin": "4F999CF4", "loadout": "AB1952BB", "loot": "0", "title": "3DFCFE6B", "vip": true },
+    "aim_harry_hawker_exit": { "parent": "721AF33", "skin": "4F999CF4", "loadout": "AB1952BB", "loot": "0", "title": "3DFCFE6B", "vip": true, "side": "allied" },
+    "aim_count_ricci": { "parent": "721AF33", "skin": { "name": "aim_count_ricci_skin", "parent": "3EB6774A", "heads": "703EBA87" }, "loadout": "AB1952BB", "loot": "0" },
+    "aim_harry_double": { "parent": "721AF33", "loadout": "AB1952BB", "loot": "0", "head": "3B5CA209" }
+  },
+
+  "people": {
+    "spy": { "edit": "191F7", "at": [0.28, -22.54, -172.55], "carries": "spy_message" },
+    "geier": {
+      "edit": "191F5", "at": [-92.37, -26.12, 111.58], "yaw": 180, "scan": "scan.geier", "carries": "landed_eagle",
+      "unlink_death": true,
+      "post": { "record": "25844", "scene": "GS2_Seated_Reading" },
+      "area": { "records": ["24F6C", "2512C"], "half": [8, 3, 8] }
+    },
+    "count": { "edit": "2533F", "type": "aim_count_ricci", "yaw": 90, "scan": "scan.count", "route": "count_lap" },
+    "balcony_guard": { "edit": "25341", "at": [-148.7, -6.8, 324.6], "yaw": 0, "post": { "record": "25342" } },
+    "double": {
+      "pick_one": ["2512E", "1A9B6", "1A9C3", "1913D", "251CA", "191A7", "18A4B", "251A6", "18A4C", "18A4D"],
+      "keep_until": "mission_finished", "type": "aim_harry_double", "voice": "double_rehearsing"
+    },
+    "harry": {
+      "new": { "soldier": "188C1", "squad": "190AE", "team": "190AD", "goal": "190AF", "engage": "25480" },
+      "type": "aim_harry_hawker", "scan_line": "1019487", "route": "harry_walk", "pace": 1.6,
+      "escorts": { "gap": 1.2, "front": { "type": "188D4AF6" }, "rear": {} },
+      "leave": {
+        "when": "all.done", "unseen": { "metres": 40, "degrees": 45 },
+        "to": [[160.8, -20, -4.9], [158.2, -20, -6.7], [162.5, -20, -8.1]]
+      }
+    },
+    "harry_exit": {
+      "new": { "like": "harry", "post": "25342" }, "type": "aim_harry_hawker_exit", "appears": "extraction.open",
+      "at": [-207.8, -22.9, -48.3], "yaw": 0
+    }
+  },
+
+  "routes": {
+    "count_lap": {
+      "loop": true,
+      "reuse": {
+        "posts": ["25340", "25355", "25357", "257B6", "2578F", "2578C", "2578A", "25788"],
+        "paths": ["257B5", "25358", "257B7", "257B8", "25791", "2578E", "2578D", "2578B"]
+      },
+      "points": [[-175.3, -6.8, 316.1], [-150.2, -6.8, 314.5], [-140.2, -6.8, 314], [-139.3, -6.8, 317], [-147, -6.8, 318.6], [-156.9, -6.8, 319.4], [-159.6, -6.8, 318.3], [-160.1, -6.8, 316.1]]
+    },
+    "harry_walk": {
+      "loop": true,
+      "new": { "post": "190B3", "path": "190B4" },
+      "points": [
+        [-1.42, -8.63, -58.2], [-31.01, -8.63, -65.03], [-38.99, -8.63, -61.43], [-40.98, -8.63, -45.15], [-27, -8.63, -35.88], [-25.82, -8.64, -14],
+        [-26.62, -8.65, -4.38], [-21.24, -8.63, 22.2], [-27.69, -8.63, 49.63], [-27.27, -8.63, 72.44], [-26.2, -8.63, 72.09], [-4.8, -8.63, 71.64],
+        [-8.68, -8.63, 42], [12.61, -8.63, 42.92], [18.66, -8.63, 41.36], [32.67, -8.63, 15.8], [46.73, -8.63, 0.65], [41.5, -8.63, -1.22],
+        [40.37, -8.63, -3.89], [32.44, -8.63, -10.12], [27.48, -8.63, -25.98], [7.39, -8.63, -34.13], [4.01, -8.63, -39.13]
+      ]
+    }
+  },
+
+  "documents": {
+    "spy_message": { "number": 65, "item": "doc.spy.name", "title": "doc.spy.name", "text": "doc.spy.text", "stock_ids": { "item": "418283E5", "title": "2DA8B270", "text": "DF1DC839" } },
+    "landed_eagle": { "number": 66, "item": "doc.eagle.item", "title": "doc.eagle.title", "text": "doc.eagle.text", "stock_ids": { "item": "4A9BF20A", "title": "2DA8B271", "text": "1404037A" } }
+  },
+
+  "voices": {
+    "double_rehearsing": {
+      "order": "shuffle", "first": [4, 10], "gap": [12, 35], "quiet_while": "alerted", "ends": "wounded",
+      "turns": [
+        ["game:M00_HARRYTOSELF_LOW_AMMO_02"],
+        ["game:M00_HARRYTOSELF_LOW_AMMO_04"],
+        ["game:M00_HARRYTOSELF_FINISHED_LOOTING_01"],
+        ["game:OW01_HARRYTOSELF_FOUND_INTEL_SECOND_SET_01", "game:OW01_HARRYTOSELF_FOUND_MUNITIONS_TRUCKS_01"],
+        ["game:OW01_HARRYTOSELF_FOUND_PARTISAN_SPY_BODY_IN_BUNKER_01"],
+        ["game:OW01_HARRYTOSELF_KILLED_OVRA_COMMANDER_01"]
+      ]
+    }
+  },
+
+  "objectives": [
+    {
+      "id": "spy", "opens": "start", "goal": { "search": "spy" },
+      "slot": { "objective": "191D1", "marker": "191D4", "done_by": "level" },
+      "rings": [ { "from": "spy.open", "at": [0.28, -22.54, -172.55], "metres": 50 } ],
+      "text_ids": { "name": ["5E514A7C", "2AC3BBF0"], "title": ["A781718D", "A781718E", "A781718F", "F0ED9433"], "about": ["ED4DAA7D", "F73E63E5"], "done_title": ["6E7420B7", "8E7A381F"], "done_about": ["983236E1", "0CD79279"] }
+    },
+    {
+      "id": "harry", "opens": "start", "goal": { "spot": "harry", "metres": 60, "degrees": 5, "done_after": 10 },
+      "slot": { "objective": "191C4", "marker": "24AC3", "done_by": "mod" },
+      "rings": [
+        { "from": "spy.done", "unless": "harry.spotted", "at": [3, -8.63, 3.5], "metres": 80, "pin": "obj.harry.pin" },
+        { "from": "harry.spotted", "follow": "harry", "metres": 25, "pin": "obj.harry.pin" }
+      ],
+      "text_ids": { "name": ["FD03FC3F"], "title": ["25656C5C"], "about": ["53C6629C"], "done_title": ["87187E16"], "done_about": ["56ED31A2"], "pin": ["DBCA4114"] }
+    },
+    {
+      "id": "geier", "opens": "spy.done", "goal": { "search": "geier" },
+      "slot": { "objective": "19255", "marker": "24C42", "done_by": "level" },
+      "rings": [ { "from": "geier.open", "at": [-92.37, -26.12, 111.58], "metres": 25, "pin": "obj.geier.pin" } ],
+      "text_ids": { "name": ["C81DC0FE"], "title": ["4A1B4970"], "about": ["D9169308"], "done_title": ["5A681782"], "done_about": ["9FCEBAB6"], "pin": ["AA7D2928"] }
+    },
+    {
+      "id": "double", "opens": "geier.done", "goal": { "kill": "double" },
+      "slot": { "objective": "25671", "marker": "191DC", "done_by": "mod", "data_from": "20630" },
+      "rings": [ { "from": "double.open", "at": [-306, -12, 98], "metres": 80, "pin": "obj.double.pin" } ],
+      "text_ids": { "name": ["31EA3780"], "title": ["AAEBBFF9"], "about": ["2688A75F"], "done_title": ["7909EB19"], "done_about": ["1468983F"] }
+    },
+    {
+      "id": "count", "opens": "start", "goal": { "kill": "count" },
+      "slot": { "objective": "191C9", "marker": "191CA", "done_by": "mod" },
+      "rings": [ { "from": "count.open", "stock": true, "metres": 50, "pin": "obj.count.pin" } ],
+      "text_ids": { "name": ["933785BD"], "title": ["66E4557D"], "about": ["5E25515B"], "done_title": ["68C74A15"], "pin": ["B93365F5"] }
+    }
+  ],
+
+  "extraction": {
+    "opens": "all.done", "objective": "258F5", "at": [-207.82, -22.9, -45.08], "reach": { "flat": 2, "height": 3 },
+    "text_ids": { "title": ["2E8E652E"] },
+    "meet": { "person": "harry_exit", "sound": "cut:harry_better_shift_it", "text": "line.better_shift_it", "metres": 10, "degrees": 40, "hold_end_until_spoken": true }
+  }
+}

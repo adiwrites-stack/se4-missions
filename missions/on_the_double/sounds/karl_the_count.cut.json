@@ -1,0 +1,23 @@
+{
+  "format": 1,
+  "words": "That must be the count. He's the one Harry was sent to kill.",
+  "sources": {
+    "see_ammo_cache": {"line":"m03_karltoself_see_ammo_cache_01","pack":"envs/Viaduct/M03_Viaduct"},
+    "kidnap_scientist_complete": {"line":"m13_karltoself_kidnap_scientist_complete_01","pack":"envs/Obliteration/M13_Obliteration"},
+    "located_harbourmaster": {"line":"m04_karltoself_located_harbourmaster_01","pack":"envs/Dockyard/M04_Dockyard"},
+    "karl_sees_sofia_body_05": {"line":"m08_karltoself_karl_sees_sofia_body_05","pack":"envs/Fortress/M08_Fortress"},
+    "killed_rothbauer": {"line":"m07_karltoself_killed_rothbauer_01","pack":"envs/Forest/M07_Forest"},
+    "after_read_abbot_note": {"line":"m05_karltoself_after_read_abbot_note_01","pack":"envs/Monte_Cassino/M05_Monte_Cassino"},
+    "on_acquiring_memo_from_dorfmann": {"line":"m04_karltoself_on_acquiring_memo_from_dorfmann_01","pack":"envs/Dockyard/M04_Dockyard"}
+  },
+  "cuts": [
+    {"from":"see_ammo_cache","start":3.015,"end":3.525,"gap_ms":0},
+    {"from":"kidnap_scientist_complete","start":1.1,"end":1.54,"gap_ms":50},
+    {"from":"located_harbourmaster","start":3.57,"end":4.045,"gap_ms":430},
+    {"from":"karl_sees_sofia_body_05","start":0.15,"end":0.245,"gap_ms":-25,"db":-1,"fade_in_ms":50},
+    {"from":"killed_rothbauer","start":1.43,"end":1.66,"gap_ms":-10,"db":-3},
+    {"from":"after_read_abbot_note","start":1.25,"end":1.4,"gap_ms":-12},
+    {"from":"on_acquiring_memo_from_dorfmann","start":4.205,"end":4.45,"gap_ms":-15},
+    {"from":"located_harbourmaster","start":4.865,"end":5.43,"gap_ms":25}
+  ]
+}

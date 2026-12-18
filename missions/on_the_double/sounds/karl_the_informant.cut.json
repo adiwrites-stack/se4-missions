@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "words": "The informant. I'm sorry.",
+  "sources": {
+    "m10_karl_encounters_informant_dlg01_l02_karl": {"line":"m10_karl_encounters_informant_dlg01_l02_karl_01","pack":"envs/Kill_Hitler/M10_Kill_Hitler"},
+    "m04_igd3b_l05_karl": {"line":"m04_igd3b_l05_karl_01","pack":"envs/Dockyard/M04_Dockyard"}
+  },
+  "cuts": [
+    {"from":"m10_karl_encounters_informant_dlg01_l02_karl","start":2.835,"end":3.52,"gap_ms":0},
+    {"from":"m04_igd3b_l05_karl","start":0.3,"end":1,"gap_ms":600}
+  ]
+}

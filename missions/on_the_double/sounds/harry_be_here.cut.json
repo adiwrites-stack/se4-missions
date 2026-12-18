@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "words": "I'm going to be here.",
+  "sources": {
+    "finished_looting_08": {"line":"m00_harrytoself_finished_looting_08","pack":"envs/MP/Compound/OW01_Compound"},
+    "finished_looting_04": {"line":"m00_harrytoself_finished_looting_04","pack":"envs/MP/Compound/OW01_Compound"}
+  },
+  "cuts": [
+    {"from":"finished_looting_08","start":0.65,"end":1.075,"gap_ms":0,"db":1,"fade_in_ms":40},
+    {"from":"finished_looting_04","start":0.64,"end":0.945,"gap_ms":10,"db":-3,"fade_out_ms":15},
+    {"from":"finished_looting_08","start":1.6,"end":2.02,"gap_ms":-15,"db":3,"fade_in_ms":25}
+  ],
+  "pitch": [[0.69,1],[0.73,0.76],[0.8,0.72],[0.87,0.64],[0.9,1]]
+}

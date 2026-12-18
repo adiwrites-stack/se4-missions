@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "words": "Thank you, old chap.",
+  "sources": {
+    "dogtags": {"line":"ow02_harrytoself_grabbed_colonel_dogtags_01","pack":"envs/MP/RailYard/OW02_RailYard"},
+    "ovra_commander": {"line":"ow01_harrytoself_killed_ovra_commander_01","pack":"envs/MP/Compound/OW01_Compound"}
+  },
+  "cuts": [
+    {"from":"dogtags","start":1.69,"end":1.935,"gap_ms":0,"db":-6},
+    {"from":"dogtags","start":1.94,"end":2.11,"gap_ms":5,"db":4,"fade_out_ms":20},
+    {"from":"ovra_commander","start":2.048,"end":2.6,"gap_ms":-20,"db":1,"fade_in_ms":30}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "cut": "Intro_Move",
+  "length": 17.5,
+  "fade_out_at": 16.3,
+  "cameras": [
+    { "camera": "Camera 3b", "at": 0, "until": 6.7, "move": { "from": [-130, -58, -115], "from_look": [-60, -9, 0], "to": [-35, -46, -125], "to_look": [-10, -9, 20] } },
+    { "camera": "Camera Vista", "at": "stock", "stretch": true },
+    { "camera": "Camera 3", "at": 12 }
+  ],
+  "other_cameras": "off",
+  "hide": ["MP_Harry_Operative", "MP_Karl_Sniper", "MP_Harry_Operative_2"],
+  "stock_lines": "off",
+  "narration": { "sound": "cut:karl_briefing", "at": 0.8, "subtitle": "intro.narration", "subtitle_seconds": 15.4, "carrier": "CS_OW00_GENERICINTRO08_L01_KARL_01" }
+}
