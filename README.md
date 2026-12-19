@@ -11,6 +11,12 @@ Each mission is only `.json` files: places, wording, objectives and cut lists. A
 - `index.json`: the list the pack reads: each mission's id, version, zip address, size and SHA-256.
 - Releases: one zip per mission version, named `<id>-<version>`.
 
+## Missions
+
+| Mission | Version | Needs |
+| --- | --- | --- |
+| ON THE DOUBLE (`on_the_double`) | 2 | SE4AIM 0.6 or newer |
+
 ## Publishing a mission
 
 1. Put or update the mission in `missions/<id>/`. For a change, raise `version` in its `mission.json`.
