@@ -50,6 +50,18 @@
     "obj.help.done_title": "Harry Hawker has escaped",
     "obj.help.done_about": "Harry's out of the barracks, and waiting at the extraction point.",
     "harry.dead": "Harry Hawker is dead",
-    "scan.count_title": "Count Ricci"
+    "scan.count_title": "Count Ricci",
+    "line.informant": "The informant. I'm sorry.",
+    "line.captured_allies": "OVRA are making sure the captured Italian allies see that Harry's alive. Something strange is going on here.",
+    "line.free_harry": "Have to find and free Harry.",
+    "line.make_a_path": "I'll need to make a path so Harry can escape.",
+    "line.thank_you": "Thank you, old chap.",
+    "line.harry_lookalike": "Well, well... What do we have here, then? A Harry lookalike.",
+    "line.the_double": "The double should be somewhere around here. Practising his lines.",
+    "line.the_lookalike": "There's the lookalike.",
+    "line.double_score": "Double-score. Good thing no one heard me say that.",
+    "line.the_count": "That must be the count. He's the one Harry was sent to kill.",
+    "line.more_to_do": "Good work, my friend. There's more to do. I'm going to be here.",
+    "line.be_here": "I'm going to be here."
   }
 }

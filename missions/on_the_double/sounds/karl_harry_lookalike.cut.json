@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "words": "Well, well... What do we have here, then? A Harry lookalike.",
+  "sources": {
+    "encryption": {"line":"m06_karltoself_encounter_encryption_decryption_area_01","pack":"envs/Coastal_Facility/M06_Coastal_Facility"},
+    "hydrogen_plant": {"line":"m08_karltoself_overload_fuel_system_objective_intro_03","pack":"envs/Fortress/M08_Fortress"},
+    "karl_sees_sofia_body_05": {"line":"m08_karltoself_karl_sees_sofia_body_05","pack":"envs/Fortress/M08_Fortress"},
+    "killed_rothbauer": {"line":"m07_karltoself_killed_rothbauer_01","pack":"envs/Forest/M07_Forest"},
+    "doppleganger_intro": {"line":"m11_karltoself_doppleganger_intro_01","pack":"envs/Inception/M11_Inception"}
+  },
+  "cuts": [
+    {"from":"encryption","start":0.24,"end":4.14,"gap_ms":0,"fade_out_ms":60},
+    {"from":"hydrogen_plant","start":0.185,"end":0.305,"gap_ms":320,"db":-3,"fade_in_ms":20},
+    {"from":"karl_sees_sofia_body_05","start":0.15,"end":0.245,"gap_ms":-12,"db":-1,"fade_in_ms":30},
+    {"from":"killed_rothbauer","start":1.43,"end":1.66,"gap_ms":-10,"db":-2},
+    {"from":"doppleganger_intro","start":8.375,"end":9.06,"gap_ms":-14}
+  ]
+}
