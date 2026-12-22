@@ -3,10 +3,10 @@
   "missions": [
     {
       "id": "on_the_double",
-      "version": 2,
-      "url": "https://github.com/adiwrites-stack/se4-missions/releases/download/on_the_double-2/on_the_double-2.zip",
-      "sha256": "d8d6dca57bfd9a476ab2781aadf18b891162efcd5dfc4e5e15f8e0be8736cbaa",
-      "size": 15417
+      "version": 3,
+      "url": "https://github.com/adiwrites-stack/se4-missions/releases/download/on_the_double-3/on_the_double-3.zip",
+      "sha256": "5b18d2fbe469440e8309470a0f38c425d57ec8fc97344250564dd7c6e5c7e87b",
+      "size": 15418
     }
   ]
 }

@@ -15,7 +15,7 @@ Each mission is only `.json` files: places, wording, objectives and cut lists. A
 
 | Mission | Version | Needs |
 | --- | --- | --- |
-| ON THE DOUBLE (`on_the_double`) | 2 | SE4AIM 0.6 or newer |
+| ON THE DOUBLE (`on_the_double`) | 3 | SE4AIM 0.6 or newer; 0.6.10 for the fixed spy line |
 
 ## Publishing a mission
 

@@ -2,7 +2,7 @@
   "format": 2,
   "id": "on_the_double",
   "save_id": "heil_hawker_sp",
-  "version": 2,
+  "version": 3,
   "uses": {
     "menu_row": 1, "stock_edit": 1, "person_type": 1, "person_edit": 1, "person_new": 1, "pick_one": 1, "route_loop": 1, "escort": 1,
     "search": 1, "kill": 1, "spot": 1, "ring": 1, "document": 1, "voice_lines": 1, "cues": 1, "areas": 1, "fails": 1,
@@ -30,10 +30,10 @@
     "unlink": ["21A3F"],
     "keep_objectives": ["191D1", "191C4", "19255", "25671", "191C9", "258F5", "258F6"],
     "boxes": [
-      { "record": "24A23", "at": [0.28, -22.54, -172.55], "half": [5, 3, 5] },
+      { "record": "24A23", "at": [1.82, -22.54, -171.77], "half": [5, 3, 5] },
       { "record": "25824", "at": [5000, 1000, 5000], "half": [1, 1, 1] }
     ],
-    "pins": [ { "record": "24A22", "at": [0.28, -22.54, -172.55] } ]
+    "pins": [ { "record": "24A22", "at": [1.82, -22.54, -171.77] } ]
   },
 
   "types": {
@@ -44,8 +44,8 @@
 
   "people": {
     "spy": {
-      "edit": "191F7", "at": [0.28, -22.54, -172.55], "carries": "spy_message",
-      "spot": { "metres": 9, "degrees": 25, "height": 3, "seconds": 0.3 }
+      "edit": "191F7", "at": [1.82, -22.54, -171.77], "carries": "spy_message",
+      "spot": { "metres": 2, "degrees": 180, "height": 3, "seconds": 0.3 }
     },
     "geier": {
       "edit": "188C2", "scan": "scan.geier", "carries": "landed_eagle",
@@ -145,7 +145,7 @@
     {
       "id": "spy", "opens": "start", "goal": { "search": "spy" },
       "slot": { "objective": "191D1", "marker": "191D4", "done_by": "level" },
-      "rings": [ { "from": "spy.open", "at": [0.28, -22.54, -172.55], "metres": 50 } ],
+      "rings": [ { "from": "spy.open", "at": [1.82, -22.54, -171.77], "metres": 50 } ],
       "text_ids": { "name": ["5E514A7C", "2AC3BBF0"], "title": ["A781718D", "A781718E", "A781718F", "F0ED9433"], "about": ["ED4DAA7D", "F73E63E5"], "done_title": ["6E7420B7", "8E7A381F"], "done_about": ["983236E1", "0CD79279"] }
     },
     {
